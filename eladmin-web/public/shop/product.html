@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>商品详情 · Daymark Crew</title>
+  <link rel="stylesheet" href="./commerce.css">
+  <script type="module" src="./product.js"></script>
+</head>
+<body>
+  <header class="shop-header">
+    <nav class="shop-shell" aria-label="Daymark Crew">
+      <a class="shop-brand" href="/shop/">Daymark<span> Crew</span></a>
+      <a class="shop-button" href="./checkout.html"><span data-copy="cart">购物车</span> <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+  <main class="shop-shell">
+    <p class="shop-back"><a href="/shop/" data-copy="back">继续逛商城</a></p>
+    <p id="load-status" class="shop-panel" role="status" data-copy="waiting">正在加载…</p>
+    <article id="product" hidden>
+      <div class="shop-panel product-overview">
+        <div class="gallery">
+          <div class="gallery-frame">
+            <img id="main-photo" alt="" hidden>
+            <span id="no-photo" data-copy="noImage">暂无商品图片</span>
+          </div>
+          <div id="thumbnails" class="gallery-thumbnails" hidden></div>
+        </div>
+        <section class="product-info" aria-labelledby="product-name">
+          <p id="sku" class="shop-muted shop-sku"></p>
+          <h1 id="product-name"></h1>
+          <p id="price" class="product-price"></p>
+          <p id="description" class="shop-muted" hidden></p>
+          <p class="shop-muted"><span data-copy="pack">每箱件数</span> · <span id="pack"></span></p>
+          <div class="shop-quantity">
+            <label for="quantity" data-copy="quantity">数量</label>
+            <input id="quantity" type="number" min="1" max="99" step="1" value="1" required>
+          </div>
+          <div class="shop-actions">
+            <button id="add" class="shop-button shop-secondary" type="button" data-copy="add">加入购物车</button>
+            <button id="buy" class="shop-button shop-primary" type="button" data-copy="buy">立即购买</button>
+            <button id="inquire" class="shop-button" type="button" data-copy="inquiry">批发询盘</button>
+          </div>
+          <p id="cart-status" class="shop-status" role="status"></p>
+          <a class="details-link" href="#details" data-copy="details">商品详情</a>
+        </section>
+      </div>
+      <section class="shop-panel product-details" id="details" aria-labelledby="details-heading">
+        <h2 id="details-heading" data-copy="details">商品详情</h2>
+        <div id="specifications" class="product-specifications" hidden>
+          <h3 data-copy="specs">商品规格</h3>
+          <p id="specs" class="shop-muted"></p>
+        </div>
+        <div id="detail-content"></div>
+      </section>
+    </article>
+  </main>
+  <dialog id="inquiry-dialog" class="shop-dialog" aria-labelledby="inquiry-heading">
+    <div class="dialog-heading">
+      <h2 id="inquiry-heading" data-copy="inquiry">批发询盘</h2>
+      <form method="dialog"><button class="shop-button dialog-close" aria-label="Close" data-label="close">×</button></form>
+    </div>
+    <p id="inquiry-product" class="shop-muted"></p>
+    <form id="inquiry-form" class="shop-form">
+      <div class="shop-fields">
+        <label><span data-copy="cases">采购箱数</span><input name="cases" type="number" min="1" max="9999" value="1" required></label>
+        <label><span data-copy="country">配送国家</span><select name="country" required></select></label>
+      </div>
+      <label><span data-copy="name">联系人</span><input name="contactName" autocomplete="name" maxlength="100" required></label>
+      <label><span data-copy="email">联系邮箱</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label><span data-copy="message">采购备注（选填）</span><textarea name="message" maxlength="1000" rows="3"></textarea></label>
+      <button type="submit" class="shop-button shop-primary" data-copy="sendInquiry">提交询盘</button>
+      <p id="inquiry-status" class="shop-status" role="status"></p>
+    </form>
+  </dialog>
+</body>
+</html>

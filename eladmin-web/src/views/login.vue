@@ -208,6 +208,7 @@
 
           <div class="login-extra">
             <el-checkbox v-model="loginForm.rememberMe" size="default">记住我</el-checkbox>
+            <a class="storefront-link" href="/shop/">进入商城前台</a>
           </div>
 
           <el-form-item class="submit-item">
@@ -766,6 +767,15 @@ export default {
     :deep(.el-checkbox__label) {
       font-size: 13.5px;
       color: #475569;
+    }
+
+    .storefront-link {
+      color: var(--theme-color, #1677ff);
+      font-size: 13.5px;
+
+      &:hover {
+        text-decoration: underline;
+      }
     }
   }
 

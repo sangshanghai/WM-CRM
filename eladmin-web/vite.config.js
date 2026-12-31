@@ -11,6 +11,19 @@ function resolve(dir) {
   return path.resolve(__dirname, dir)
 }
 
+function serveStorefrontEntry(server) {
+  server.middlewares.use((request, response, next) => {
+    if (/^\/shop(?:\?|$)/.test(request.url)) {
+      const location = request.url.replace(/^\/shop/, '/shop/')
+      response.writeHead(308, { Location: location }).end()
+      return
+    }
+    // Vite 开发服务器按文件名提供 public 下的资源。
+    request.url = request.url.replace(/^\/shop\/(?=\?|$)/, '/shop/index.html')
+    next()
+  })
+}
+
 /**
  * 轻量 SVG Sprite 虚拟模块插件：
  * 将 src/assets/icons/svg/*.svg 编译为 <symbol id="icon-xxx"> 并注入 DOM，
@@ -119,6 +132,11 @@ export default defineConfig(({ mode, command }) => {
     envPrefix: ['VITE_', 'VUE_APP_'],
     plugins: [
       vue(),
+      {
+        name: 'storefront-entry',
+        configureServer: serveStorefrontEntry,
+        configurePreviewServer: serveStorefrontEntry
+      },
       svgSpritePlugin(resolve('src/assets/icons/svg')),
       command === 'build' && compression({
         algorithm: 'gzip',

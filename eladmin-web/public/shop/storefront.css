@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+body { margin: 0; }
+#daymark-crew [hidden] { display: none !important; }
+
+#daymark-crew {
+  color-scheme: light dark;
+  --paper: light-dark(#fffaf0, #211b30);
+  --on-paper: light-dark(#241944, #fff2df);
+  --sub: light-dark(#514767, #d9c9e9);
+  --shell-line: light-dark(#30244c, #e8d8ff);
+  --pop-ink: #25164b;
+  --purple: #5325c3;
+  --pink: #ffc6ed;
+  --yellow: #ffdc55;
+  --mint: #aff4e8;
+  --lilac: #d4c4ff;
+  --display: 'Bricolage Grotesque', 'Arial Black', system-ui, sans-serif;
+  background: var(--paper);
+  min-height: 100vh;
+  color: var(--on-paper);
+  font: 500 14px/1.46 Inter, system-ui, sans-serif;
+  isolation: isolate;
+  position: relative;
+}
+#daymark-crew *, #daymark-crew *::before, #daymark-crew *::after { box-sizing: border-box; }
+#daymark-crew :where(h1,h2,h3,p,figure,dl,dd) { margin: 0; }
+#daymark-crew :where(button,input,select) { font: inherit; color: inherit; }
+#daymark-crew [hidden] { display: none !important; }
+#daymark-crew .pp-wrap { width: 100%; max-width: 1180px; margin-inline: auto; padding-inline: clamp(14px, 4vw, 43px); }
+#daymark-crew .pp-top { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: 8px; }
+#daymark-crew .pp-logo { display: inline-flex; align-items: center; gap: 5px; text-decoration: none; color: inherit; font: 800 clamp(24px, 4vw, 36px)/1 var(--display); letter-spacing: -.084em; white-space: nowrap; }
+#daymark-crew .pp-logo-mark { display: grid; place-items: center; width: 28px; height: 28px; border: 2px solid var(--pop-ink); border-radius: 50%; background: var(--yellow); color: var(--pop-ink); font: 700 21px/1 system-ui; letter-spacing: 0; transform: rotate(-12deg); box-shadow: 2px 2px 0 var(--pop-ink); }
+#daymark-crew .pp-logo-dot { color: light-dark(var(--purple), #cfaeff); }
+#daymark-crew .pp-nav, #daymark-crew .pp-tools, #daymark-crew .pp-actions { display: flex; align-items: center; gap: 8px; }
+#daymark-crew .pp-nav { gap: clamp(2px, 2vw, 22px); }
+#daymark-crew .pp-btn { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 8px; padding: 8px 13px; border: 2px solid transparent; border-radius: 100px; background: transparent; font-size: 13px; font-weight: 800; line-height: 1.2; text-align: center; transition: background 160ms, transform 160ms, box-shadow 160ms; }
+#daymark-crew .pp-btn:hover { transform: translateY(-2px); }
+#daymark-crew .pp-btn:active { transform: translateY(2px); }
+#daymark-crew .pp-ink { background: var(--pop-ink); color: #fffaf0; border-color: var(--pop-ink); }
+#daymark-crew .pp-ink:hover { background: var(--purple); }
+#daymark-crew .pp-paper { background: #fffaf0; color: var(--pop-ink); border-color: var(--pop-ink); }
+#daymark-crew .pp-paper:hover { background: var(--yellow); }
+#daymark-crew .pp-yellow { background: var(--yellow); color: var(--pop-ink); border-color: var(--pop-ink); }
+#daymark-crew .pp-yellow:hover { background: #fff099; }
+#daymark-crew .pp-raised { box-shadow: 3px 4px 0 var(--pop-ink); }
+#daymark-crew .pp-raised:hover { box-shadow: 3px 6px 0 var(--pop-ink); }
+#daymark-crew .pp-raised:active { box-shadow: 1px 1px 0 var(--pop-ink); }
+#daymark-crew .pp-tools .pp-btn { padding-inline: 9px; white-space: nowrap; }
+#daymark-crew .pp-bag-icon { position: relative; width: 15px; height: 12px; margin-top: 3px; border: 1.6px solid currentColor; border-radius: 2px 2px 4px 4px; flex: none; }
+#daymark-crew .pp-bag-icon::before { content: ''; position: absolute; width: 7px; height: 5px; inset: -5px 0 auto; margin-inline: auto; border: 1.4px solid currentColor; border-bottom: 0; border-radius: 5px 5px 0 0; }
+#daymark-crew .pp-count { display: grid; place-items: center; width: 21px; height: 21px; border-radius: 50%; background: var(--yellow); color: var(--pop-ink); font-size: 11px; }
+
+#daymark-crew .pp-hero { display: grid; grid-template-columns: 42% 58%; border: 2px solid var(--shell-line); border-radius: 22px; overflow: hidden; box-shadow: 5px 6px 0 var(--shell-line); color: var(--pop-ink); }
+#daymark-crew .pp-hero-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 16px; padding: clamp(24px, 4vw, 46px) clamp(20px, 3.5vw, 42px); background: var(--pink); }
+#daymark-crew .pp-kicker { display: inline-flex; align-items: center; gap: 6px; width: fit-content; border: 1.6px solid var(--pop-ink); border-radius: 100px; background: var(--yellow); padding: 4px 9px; font-size: 10px; font-weight: 800; letter-spacing: .105em; text-transform: uppercase; }
+#daymark-crew .pp-hero h1 { font: 800 clamp(42px, 5.85vw, 73px)/.95 var(--display); letter-spacing: -.069em; }
+#daymark-crew:lang(ru) .pp-hero h1 { font-size: clamp(37px, 4.65vw, 59px); letter-spacing: -.06em; }
+#daymark-crew:lang(zh) .pp-hero h1 { font-size: clamp(36px, 4.8vw, 62px); line-height: 1.09; letter-spacing: -.056em; }
+#daymark-crew .pp-hero h1 span { display: block; }
+#daymark-crew .pp-hero h1 span:last-child { color: var(--purple); }
+#daymark-crew .pp-hero p:not(.pp-kicker) { max-width: 29ch; font-size: 14px; }
+#daymark-crew .pp-actions { flex-wrap: wrap; gap: 8px; }
+#daymark-crew .pp-hero-copy > * { animation: pp-appear 520ms cubic-bezier(.19,1,.31,1) both; }
+#daymark-crew .pp-hero-copy > :nth-child(2) { animation-delay: 55ms; }
+#daymark-crew .pp-hero-copy > :nth-child(3) { animation-delay: 105ms; }
+#daymark-crew .pp-hero-copy > :nth-child(4) { animation-delay: 150ms; }
+#daymark-crew .pp-stage { position: relative; display: grid; align-items: center; align-self: stretch; min-width: 0; min-height: 315px; aspect-ratio: 16 / 11; border-inline-start: 2px solid var(--pop-ink); background: #c6afff; overflow: hidden; }
+#daymark-crew .pp-scene { position: absolute; inset: 0; display: grid; align-items: center; }
+#daymark-crew .pp-scene > svg { display: block; width: 100%; height: 100%; }
+#daymark-crew .pp-pin { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; display: grid; place-items: center; border: 2px solid var(--pop-ink); border-radius: 50%; width: 45px; height: 45px; background: #fffaf0; color: var(--pop-ink); box-shadow: 3px 4px 0 var(--pop-ink); font-size: 27px; font-weight: 700; line-height: 1; transition: scale 180ms, background 180ms, rotate 180ms; animation: pp-pin-in 460ms 450ms both cubic-bezier(.22,1.35,.4,1); }
+#daymark-crew .pp-pin:nth-of-type(2) { animation-delay: 540ms; }
+#daymark-crew .pp-pin:nth-of-type(3) { animation-delay: 620ms; }
+#daymark-crew .pp-pin:hover, #daymark-crew .pp-pin:focus-visible { scale: 1.12; rotate: -10deg; background: var(--yellow); }
+#daymark-crew .pp-pin:active { scale: .92; }
+#daymark-crew .pp-scene-caption { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: center; gap: 5px; max-width: calc(100% - 24px); border: 1.6px solid var(--pop-ink); border-radius: 100px; background: #fffaf0; color: var(--pop-ink); padding: 4px 9px; font-size: 10px; font-weight: 800; pointer-events: none; }
+
+#daymark-crew .pp-shop { padding-block: clamp(34px, 5.1vw, 56px) 35px; scroll-margin: 15px; }
+#daymark-crew .pp-section-head { display: flex; justify-content: space-between; align-items: center; gap: 13px; flex-wrap: wrap; margin-block-end: 16px; }
+#daymark-crew .pp-section-head h2, #daymark-crew .pp-wholesale h2 { font: 800 clamp(30px, 4.55vw, 52px)/.98 var(--display); letter-spacing: -.065em; }
+#daymark-crew .pp-filters { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+#daymark-crew .pp-filters .pp-btn { border-color: var(--shell-line); padding-inline: 11px; }
+#daymark-crew .pp-filters .pp-btn[aria-pressed='true'] { background: var(--yellow); color: var(--pop-ink); border-color: var(--pop-ink); }
+#daymark-crew .pp-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(8px, 1.7vw, 17px); }
+#daymark-crew .pp-card { min-width: 0; border: 2px solid var(--shell-line); border-radius: 15px; overflow: hidden; background: var(--paper); animation: pp-appear 300ms calc(var(--index) * 28ms) both ease-out; }
+#daymark-crew .pp-product-art { position: relative; display: block; width: 100%; padding: 0; border: 0; border-bottom: 2px solid var(--pop-ink); background: var(--product-color); overflow: hidden; aspect-ratio: 1.68; }
+#daymark-crew .pp-product-art::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(#25164b39 1.1px, transparent 1.4px); background-size: 8px 8px; mask-image: linear-gradient(145deg, #000 0, transparent 57%); }
+#daymark-crew .pp-product-art img { position: relative; display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; }
+#daymark-crew a.pp-btn { text-decoration: none; }
+#daymark-crew .pp-product-art svg { position: relative; display: block; width: 100%; height: 100%; padding: 8px; transform: rotate(-6deg); transition: transform 270ms cubic-bezier(.2,1.6,.43,1); }
+#daymark-crew .pp-product-art:hover svg, #daymark-crew .pp-product-art:focus-visible svg { transform: scale(1.13) rotate(3deg); }
+#daymark-crew .pp-item-info { min-height: 75px; display: flex; align-items: center; justify-content: space-between; gap: 5px; padding: 8px clamp(6px,1.3vw,14px); }
+#daymark-crew .pp-item-info h3 { overflow-wrap: anywhere; font-weight: 800; font-size: clamp(12px, 1.5vw, 16px); line-height: 1.2; }
+#daymark-crew .pp-price { color: var(--sub); font-size: 12px; margin-block-start: 3px; }
+#daymark-crew .pp-plus { width: 44px; height: 44px; flex: none; padding: 0; color: var(--pop-ink); background: var(--yellow); border-color: var(--pop-ink); font-size: 23px; }
+#daymark-crew .pp-plus:hover { background: var(--mint); }
+#daymark-crew .pp-wholesale { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 17px; padding: clamp(19px, 3.4vw, 34px); border: 2px solid var(--shell-line); border-radius: 18px; background: var(--mint); color: var(--pop-ink); }
+#daymark-crew .pp-wholesale p { font-size: 13px; margin-top: 6px; }
+#daymark-crew .pp-footer { min-height: 64px; display: flex; gap: 8px; align-items: center; justify-content: space-between; color: var(--sub); font-size: 11px; }
+#daymark-crew .pp-footer .pp-logo { font-size: 24px; }
+#daymark-crew .pp-footer .pp-logo-mark { width: 22px; height: 22px; font-size: 16px; }
+#daymark-crew .pp-admin-link { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+
+#daymark-crew .pp-dialog { position: absolute; inset: var(--top, 14px) clamp(10px, 3.8vw, 36px) auto auto; margin: 0; width: min(378px, calc(100% - 23px)); max-width: none; max-height: none; border: 2px solid var(--pop-ink); border-radius: 17px; background: #fffaf0; color: var(--pop-ink); padding: 17px; box-shadow: 5px 5px 0 var(--pop-ink); }
+#daymark-crew .pp-dialog[open] { animation: pp-drawer 230ms cubic-bezier(.2,1.23,.4,1) both; }
+#daymark-crew .pp-dialog::backdrop { background: #25164b75; }
+@media (min-width: 741px) {
+  #daymark-crew .pp-dialog[data-scene-detail] { right: auto; left: clamp(10px, 4vw, 43px); }
+  #daymark-crew .pp-dialog[data-scene-detail]::backdrop { background: #25164b43; }
+}
+#daymark-crew .pp-dialog-head { display: flex; justify-content: space-between; align-items: start; gap: 8px; margin-block-end: 13px; }
+#daymark-crew .pp-dialog-head h2 { font: 800 27px/1.04 var(--display); letter-spacing: -.045em; overflow-wrap: anywhere; }
+#daymark-crew .pp-close { background: var(--pink); border-color: var(--pop-ink); width: 44px; flex: none; padding: 0; font-size: 21px; margin: -3px -3px 0 0; }
+#daymark-crew .pp-detail-mark { height: 133px; border: 2px solid var(--pop-ink); border-radius: 12px; background: var(--product-color); margin-block-end: 11px; overflow: hidden; }
+#daymark-crew .pp-detail-mark svg { display: block; width: 100%; height: 100%; padding: 5px; }
+#daymark-crew .pp-facts { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; margin-block-end: 12px; font-size: 13px; }
+#daymark-crew .pp-facts dd { font-weight: 800; }
+#daymark-crew .pp-fields { display: grid; gap: 10px; }
+#daymark-crew .pp-fields label { display: grid; gap: 4px; font-size: 12px; font-weight: 800; }
+#daymark-crew .pp-fields :is(select,input,textarea) { display: block; width: 100%; min-width: 0; min-height: 44px; padding: 5px 10px; border: 1.6px solid var(--pop-ink); border-radius: 8px; background: #fffaf0; color: var(--pop-ink); font-size: 16px; color-scheme: light; }
+#daymark-crew .pp-fields textarea { resize: vertical; }
+#daymark-crew .pp-dialog[data-inquiry] { position: fixed; inset: 0; margin: auto; max-height: calc(100dvh - 24px); width: min(470px, calc(100% - 24px)); }
+#daymark-crew .pp-catalog-status { margin-block: 18px; color: var(--sub); }
+#daymark-crew .pp-announcements { margin-block-end: 16px; padding: 12px 16px; border: 1.6px solid var(--shell-line); border-radius: 12px; }
+#daymark-crew .pp-announcements h2 { font-size: 14px; margin-block-end: 4px; }
+#daymark-crew .pp-announcements details { margin-block-start: 6px; }
+#daymark-crew .pp-announcements summary { cursor: pointer; font-weight: 700; overflow-wrap: anywhere; }
+#daymark-crew .pp-announcements p { margin-block-start: 5px; white-space: pre-wrap; overflow-wrap: anywhere; }
+#daymark-crew .pp-confirm[data-error] { background: #ffd9d2; }
+#daymark-crew .pp-fields > button { justify-self: start; }
+#daymark-crew .pp-confirm { background: var(--mint); border-radius: 8px; padding: 7px 9px; font-size: 13px; }
+#daymark-crew .pp-lines { display: grid; gap: 5px; margin: 0; padding: 0; list-style: none; }
+#daymark-crew .pp-lines li { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 5px; border-bottom: 1px solid #25164b32; padding-block: 4px; font-size: 13px; }
+#daymark-crew .pp-lines li strong { overflow-wrap: anywhere; }
+#daymark-crew .pp-step { display: flex; align-items: center; gap: 4px; }
+#daymark-crew .pp-step button { width: 44px; padding-inline: 0; font-size: 18px; }
+#daymark-crew .pp-total { display: flex; justify-content: space-between; gap: 9px; margin-top: 12px; font-weight: 800; }
+#daymark-crew .pp-sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#daymark-crew .pp-fly { position: absolute; z-index: 5; display: grid; place-items: center; width: 38px; height: 38px; border: 2px solid var(--pop-ink); border-radius: 50%; background: var(--yellow); color: var(--pop-ink); font-size: 22px; box-shadow: 2px 2px 0 var(--pop-ink); pointer-events: none; }
+#daymark-crew .pp-spark { position: absolute; z-index: 5; pointer-events: none; color: var(--pop-ink); text-shadow: 0 1px var(--yellow), 0 -1px var(--yellow), 1px 0 var(--yellow), -1px 0 var(--yellow); font-weight: 800; font-size: 16px; }
+#daymark-crew [data-cart].pp-bump { animation: pp-bump 350ms ease-out; }
+@keyframes pp-appear { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pp-pin-in { from { opacity: 0; scale: .35; } to { opacity: 1; scale: 1; } }
+@keyframes pp-drawer { from { opacity: 0; transform: translateX(14px) scale(.96); } to { opacity: 1; transform: translateX(0) scale(1); } }
+@keyframes pp-bump { 0%,100% { scale: 1; } 35% { scale: 1.2; rotate: -7deg; } 65% { scale: .97; } }
+.pop-art-hero { display: block; width: 100%; height: 100%; overflow: hidden; }
+.pop-art-hero .pop-art-line { stroke: #281e3a; stroke-linecap: round; stroke-linejoin: round; }
+.pop-art-hero .pop-art-mug { transform-origin: 225px 310px; animation: pop-art-mug-bob 4.4s ease-in-out 450ms 2 both; }
+.pop-art-hero .pop-art-bin { transform-origin: 472px 227px; animation: pop-art-bin-sway 4.5s ease-in-out 650ms 2 both; }
+.pop-art-hero .pop-art-steam { animation: pop-art-steam-rise 3.4s ease-in-out 450ms 2 both; }
+.pop-art-hero .pop-art-shine { transform-box: fill-box; transform-origin: center; animation: pop-art-shine 3.6s ease-in-out 600ms 2 both; }
+.pop-art-hero .pop-art-shine:nth-child(even) { animation-delay: 1.35s; }
+.pop-art-hero .pop-art-pump { transform-origin: 523px 378px; }
+.pop-art-hero .pop-art-activated { animation: pop-art-pop 550ms cubic-bezier(.2,.68,.31,1.1) both; }
+@keyframes pop-art-mug-bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
+@keyframes pop-art-bin-sway { 0%,100% { transform: rotate(0); } 48% { transform: translateY(-5px) rotate(3deg); } }
+@keyframes pop-art-steam-rise { 0%,100% { opacity: 1; transform: translateY(0); } 52% { opacity: .72; transform: translateY(-8px); } }
+@keyframes pop-art-shine { 0%,100% { opacity: 1; transform: scale(1) rotate(0); } 48% { opacity: .55; transform: scale(.74) rotate(22deg); } }
+@keyframes pop-art-pop { 0%,100% { transform: translateY(0) scale(1); } 32% { transform: translateY(-15px) scale(1.06,.94); } 59% { transform: translateY(-9px) scale(.98,1.04); } }
+@media (prefers-reduced-motion: reduce) { .pop-art-hero * { animation: none !important; } }
+@media (max-width: 740px) {
+  #daymark-crew .pp-hero { grid-template-columns: 1fr; }
+  #daymark-crew .pp-hero-copy { padding: 23px 20px; gap: 13px; }
+  #daymark-crew .pp-hero h1 { font-size: clamp(42px, 8.7vw, 66px); }
+  #daymark-crew:lang(ru) .pp-hero h1 { font-size: clamp(34px, 7.9vw, 60px); }
+  #daymark-crew:lang(zh) .pp-hero h1 { font-size: clamp(34px, 8vw, 58px); }
+  #daymark-crew .pp-stage { border-inline-start: 0; border-block-start: 2px solid var(--pop-ink); aspect-ratio: 16 / 11; min-height: 0; }
+  #daymark-crew .pp-top { min-height: 62px; }
+}
+@media (max-width: 530px) {
+  #daymark-crew .pp-nav { display: none; }
+  #daymark-crew .pp-pin { width: 44px; height: 44px; }
+  #daymark-crew .pp-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #daymark-crew .pp-logo-mark { width: 24px; height: 24px; font-size: 18px; }
+  #daymark-crew .pp-top .pp-tools { gap: 2px; }
+  #daymark-crew .pp-top .pp-tools button { padding-inline: 6px; gap: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #daymark-crew *, #daymark-crew *::before, #daymark-crew *::after, #daymark-crew .pp-dialog::backdrop { animation: none !important; transition: none !important; }
+}
+
+#daymark-crew .dc-hero {
+  --crew-stage: #ffc43f;
+  --crew-copy: #ffe79c;
+  --crew-shade: #ff8a40;
+  --crew-highlight: #fff2b9;
+  --crew-tag: #ffb9ea;
+  --crew-room: #fff3cc;
+  border: 2px solid var(--shell-line);
+  border-radius: 22px;
+  box-shadow: 5px 5px 0 var(--shell-line);
+  overflow: hidden;
+  color: var(--pop-ink);
+  scroll-margin-block: 12px;
+}
+#daymark-crew .pp-featured-banner { position: relative; margin-bottom: 24px; overflow: hidden; border: 2px solid var(--shell-line); border-radius: 22px; background: #fff9ec; box-shadow: 5px 5px 0 var(--shell-line); }
+#daymark-crew .pp-featured-banner > img { display: block; width: 100%; aspect-ratio: 2.45; object-fit: contain; }
+#daymark-crew .pp-banner-controls { display: flex; justify-content: center; align-items: center; gap: 9px; padding: 7px; border-top: 2px solid var(--shell-line); color: var(--pop-ink); }
+#daymark-crew .pp-banner-controls button { min-width: 44px; padding-inline: 10px; border-color: var(--pop-ink); }
+#daymark-crew .pp-banner-controls span { min-width: 4ch; text-align: center; font-variant-numeric: tabular-nums; font-size: 13px; }
+#daymark-crew .dc-hero[data-featured='box'] { --crew-stage: #69ddc7; --crew-copy: #c1f9de; --crew-shade: #39aeb2; --crew-highlight: #ddffee; --crew-tag: #ffb6e1; --crew-room: #e6faeb; }
+#daymark-crew .dc-hero[data-featured='pump'] { --crew-stage: #b6a0ff; --crew-copy: #e5d7ff; --crew-shade: #8e69e8; --crew-highlight: #efdfff; --crew-tag: #b3f6ee; --crew-room: #f0e8ff; }
+#daymark-crew .dc-main { display: grid; grid-template-columns: minmax(0, 43fr) minmax(0, 57fr); background: var(--crew-copy); transition: background 320ms ease; }
+#daymark-crew .dc-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-width: 0; gap: 12px; padding: clamp(25px, 4.2vw, 47px) clamp(20px,3.65vw,44px); }
+#daymark-crew .dc-eyebrow { min-height: 25px; display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 10px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+#daymark-crew .dc-eyebrow span:first-child { border: 1.5px solid var(--pop-ink); border-radius: 100px; background: var(--crew-tag); padding: 3px 8px; transition: background 320ms ease; }
+#daymark-crew .dc-name { min-width: 0; font: 800 clamp(40px, 6.25vw, 81px)/.9 var(--display); letter-spacing: -.07em; overflow-wrap: anywhere; }
+#daymark-crew .dc-name span { display: block; }
+#daymark-crew .dc-name span:last-child { color: #5426a4; font-size: .74em; line-height: 1.07; margin-top: 2px; }
+#daymark-crew:lang(zh) .dc-name { font-size: clamp(42px, 7vw, 88px); letter-spacing: -.06em; line-height: 1; }
+#daymark-crew:lang(ru) .dc-name { font-size: clamp(36px, 5.6vw, 70px); }
+#daymark-crew .dc-description { max-width: 29ch; font-size: 13px; line-height: 1.48; }
+#daymark-crew .dc-copy .pp-actions { gap: 7px; }
+#daymark-crew .dc-copy .pp-btn { padding-inline: 12px; }
+#daymark-crew .dc-price { padding-left: 3px; font-size: 16px; font-weight: 800; font-variant-numeric: tabular-nums; }
+#daymark-crew .dc-main.dc-enter .dc-copy > :is(.dc-name,.dc-description,.pp-actions) { animation: dc-copy-in 370ms cubic-bezier(.15,.8,.28,1) both; }
+#daymark-crew .dc-main.dc-enter .dc-description { animation-delay: 45ms; }
+#daymark-crew .dc-main.dc-enter .dc-copy .pp-actions { animation-delay: 70ms; }
+#daymark-crew .dc-stage { position: relative; display: grid; place-items: center; min-height: 363px; min-width: 0; overflow: hidden; isolation: isolate; border-inline-start: 2px solid var(--pop-ink); background: var(--crew-stage); transition: background 320ms ease; touch-action: pan-y; }
+#daymark-crew .dc-halftone { position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(#25164b69 1.05px, transparent 1.6px); background-size: 8px 8px; mask-image: linear-gradient(130deg,#000 0,transparent 44%,transparent 65%,#000 100%); opacity: .65; }
+#daymark-crew .dc-burst { position: absolute; z-index: -1; width: min(89%, 530px); aspect-ratio: 1; transform: rotate(-16deg); background: repeating-conic-gradient(from 19deg, var(--crew-highlight) 0deg 12deg, transparent 12deg 25deg); mask-image: radial-gradient(ellipse, #000 15%,#000c 30%,transparent 68%); pointer-events: none; }
+#daymark-crew .dc-orbit { position: absolute; z-index: -1; width: 85%; height: 57%; border: 2px solid #25164b8c; border-radius: 50%; transform: rotate(-18deg); pointer-events: none; }
+#daymark-crew .dc-orbit::before { content: ''; position: absolute; inset: 8px; border: 1px dashed #25164b77; border-radius: inherit; }
+#daymark-crew .dc-floor { position: absolute; inset: 79% -10% -30%; z-index: -1; transform: skewY(-3deg); border-top: 2px solid #25164b85; background: repeating-linear-gradient(105deg, #fff8 0 2px, transparent 2px 23px), var(--crew-shade); opacity: .66; pointer-events: none; transition: background 320ms ease; }
+#daymark-crew .dc-deco { position: absolute; color: var(--crew-highlight); -webkit-text-stroke: 1.5px var(--pop-ink); font-size: clamp(28px, 5.9vw, 63px); line-height: 1; pointer-events: none; }
+#daymark-crew .dc-deco-a { left: 12%; top: 20%; transform: rotate(-13deg); }
+#daymark-crew .dc-deco-b { right: 12%; top: 33%; transform: rotate(17deg); font-size: clamp(22px,3.7vw,38px); }
+#daymark-crew .dc-deco-c { left: 18%; bottom: 19%; transform: rotate(13deg); font-size: clamp(20px,3.3vw,33px); }
+#daymark-crew .dc-sticker { position: absolute; z-index: 2; top: 13px; right: 13px; display: grid; place-items: center; min-width: 62px; min-height: 34px; padding: 4px 8px; border: 2px solid var(--pop-ink); border-radius: 100px; color: var(--pop-ink); background: var(--crew-tag); transform: rotate(6deg); font-size: 11px; font-weight: 800; font-variant-numeric: tabular-nums; pointer-events: none; }
+#daymark-crew .dc-portrait { position: relative; align-self: stretch; width: 100%; min-width: 0; border: 0; background: transparent; display: grid; justify-items: center; align-content: center; padding: 10px 18% 37px; touch-action: pan-y; }
+#daymark-crew .dc-portrait:focus-visible { outline-offset: -7px; }
+#daymark-crew .dc-portrait-art { width: min(100%, 385px); aspect-ratio: 320 / 260; display: grid; place-items: center; pointer-events: none; }
+#daymark-crew .dc-portrait-art :is(svg, img) { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(5px 8px 0 #25164b37); transform-origin: 50% 82%; }
+#daymark-crew .dc-portrait-art img { object-fit: contain; }
+#daymark-crew .dc-main.dc-enter .dc-portrait-art :is(svg, img) { animation: dc-mascot-in 550ms cubic-bezier(.22,.9,.33,1.25) both; }
+#daymark-crew .dc-stage.dc-play .dc-portrait-art :is(svg, img) { animation: dc-hop 550ms cubic-bezier(.3,.65,.42,1) both; }
+#daymark-crew .dc-hero[data-featured='box'] .dc-stage.dc-play .dc-portrait-art svg { animation-name: dc-shake; }
+#daymark-crew .dc-hero[data-featured='pump'] .dc-stage.dc-play .dc-portrait-art svg { animation-name: dc-wobble; }
+#daymark-crew .dc-stage.dc-play .dc-deco { animation: dc-twinkle 540ms cubic-bezier(.18,.75,.32,1.25) both; }
+#daymark-crew .dc-play-label { position: absolute; bottom: 12px; left: 50%; translate: -50% 0; white-space: nowrap; display: inline-flex; gap: 5px; align-items: center; padding: 4px 9px; border: 1.5px solid var(--pop-ink); border-radius: 100px; color: var(--pop-ink); background: #fff8ed; font-size: 10px; font-weight: 800; }
+#daymark-crew .dc-portrait:hover .dc-play-label, #daymark-crew .dc-portrait:focus-visible .dc-play-label { background: var(--crew-tag); }
+#daymark-crew .dc-roster-wrap { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 9px; align-items: center; padding: 8px clamp(8px, 1.7vw, 15px); border-top: 2px solid var(--pop-ink); background: var(--crew-room); transition: background 320ms ease; }
+#daymark-crew .dc-arrow { width: 44px; padding: 0; border-color: var(--pop-ink); background: #fff9ec; color: var(--pop-ink); font-size: 19px; }
+#daymark-crew .dc-arrow:hover { background: var(--crew-tag); }
+#daymark-crew .dc-roster { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 14px) / 3); gap: 7px; overflow-x: auto; padding: 4px; scrollbar-width: thin; }
+#daymark-crew .dc-role { min-width: 0; justify-content: flex-start; gap: 5px; padding: 4px 9px; border-color: #25164b70; background: #fff9ec; color: var(--pop-ink); border-radius: 9px; box-shadow: 0 1px 0 #25164b2b; }
+#daymark-crew .dc-role[aria-pressed='true'] { border-color: var(--pop-ink); background: var(--role-fill); box-shadow: 2px 2px 0 var(--pop-ink); }
+#daymark-crew .dc-role :is(svg, img) { display: block; width: clamp(31px, 5vw, 51px); height: 34px; flex: none; overflow: visible; object-fit: contain; }
+#daymark-crew .dc-role-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 800; }
+#daymark-crew .dc-revisit { margin-block: 0 26px; }
+#daymark-crew .dc-revisit :is(h1,h2) { font: 800 clamp(30px, 4.7vw, 53px)/1.01 var(--display); letter-spacing: -.055em; }
+#daymark-crew .dc-revisit .pp-stage { min-height: 260px; }
+#daymark-crew .dc-specs { display: grid; gap: 5px; margin: 0 0 12px; }
+#daymark-crew .dc-specs details { border: 1px solid #25164b52; border-radius: 8px; padding: 0 9px; background: #fffdf7; }
+#daymark-crew .dc-specs summary { display: list-item; padding: 8px 0; font-size: 12px; font-weight: 800; }
+#daymark-crew .dc-specs summary::marker { color: #582bbb; }
+#daymark-crew .dc-specs details > div { padding-bottom: 8px; font-size: 12px; }
+@keyframes dc-copy-in { from { opacity: .25; transform: translate(0,9px); } to { opacity: 1; transform: translate(0,0); } }
+@keyframes dc-mascot-in { from { opacity: 0; transform: translateX(var(--crew-direction, 22px)) translateY(12px) rotate(-12deg) scale(.75); } to { opacity: 1; transform: none; } }
+@keyframes dc-hop { 0%,100% { transform: none; } 18% { transform: scale(1.1,.88); } 46% { transform: translateY(-24px) rotate(-8deg) scale(.97,1.08); } 71% { transform: translateY(-10px) rotate(5deg); } 87% { transform: scale(1.04,.96); } }
+@keyframes dc-shake { 0%,100% { transform: none; } 25% { transform: translate(-12px,-6px) rotate(-10deg); } 52% { transform: translate(12px,-7px) rotate(9deg); } 75% { transform: translate(-4px,-2px) rotate(-4deg); } }
+@keyframes dc-wobble { 0%,100% { transform: none; } 22% { transform: scale(1.13,.8); } 50% { transform: translateY(-17px) scale(.91,1.09); } 75% { transform: translateY(-4px) scale(1.06,.93); } }
+@keyframes dc-twinkle { 0%,100% { scale: 1; } 44% { scale: 1.36; rotate: 25deg; } }
+@media (max-width: 740px) {
+  #daymark-crew .dc-main { grid-template-columns: 1fr; }
+  #daymark-crew .dc-copy { gap: 9px; padding: 19px 18px 20px; }
+  #daymark-crew .dc-name, #daymark-crew:lang(zh) .dc-name, #daymark-crew:lang(ru) .dc-name { font-size: clamp(37px, 9.8vw, 58px); }
+  #daymark-crew .dc-name span { display: inline; }
+  #daymark-crew .dc-name span:last-child { margin-inline-start: .14em; }
+  #daymark-crew .dc-description { max-width: 43ch; }
+  #daymark-crew .dc-stage { min-height: 0; aspect-ratio: 1.56; border-inline-start: 0; border-block-start: 2px solid var(--pop-ink); }
+  #daymark-crew .dc-portrait { padding: 3px 20% 30px; grid-template-rows: minmax(0, 1fr); align-items: center; }
+  #daymark-crew .dc-portrait-art { width: min(100%, 280px); }
+  #daymark-crew .dc-revisit .pp-stage { min-height: 0; }
+}
+@media (max-width: 480px) {
+  #daymark-crew .pp-featured-banner > img { aspect-ratio: 1.7; }
+  #daymark-crew .dc-roster-wrap { gap: 4px; padding: 6px 5px; }
+  #daymark-crew .dc-roster { grid-auto-columns: calc((100% - 8px) / 3); gap: 4px; }
+  #daymark-crew .dc-role { justify-content: center; gap: 3px; padding: 4px 2px; font-size: 11px; }
+  #daymark-crew .dc-role :is(svg, img) { display: none; }
+  #daymark-crew .dc-sticker { top: 9px; right: 10px; }
+}

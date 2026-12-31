@@ -6,6 +6,7 @@
     </div>
 
     <div class="right-menu">
+      <a class="right-menu-item storefront-link hover-effect" href="/shop/">商城前台</a>
       <template v-if="device !== 'mobile'">
         <search id="header-search" class="right-menu-item header-search-item" />
 
@@ -201,6 +202,11 @@ export default {
       &.header-search-item {
         width: auto;
         padding: 0 6px;
+      }
+
+      &.storefront-link {
+        font-size: 13.5px;
+        white-space: nowrap;
       }
 
       &.hover-effect {

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>确认订单 · Daymark Crew</title>
+  <link rel="stylesheet" href="./commerce.css">
+  <script type="module" src="./checkout.js"></script>
+</head>
+<body>
+  <header class="shop-header">
+    <nav class="shop-shell" aria-label="Daymark Crew">
+      <a class="shop-brand" href="/shop/">Daymark<span> Crew</span></a>
+    </nav>
+  </header>
+  <main class="shop-shell">
+    <p class="shop-back"><a href="/shop/" data-copy="back">继续逛商城</a></p>
+    <h1 class="checkout-title" data-copy="orderTitle">确认订单</h1>
+    <p id="load-status" class="shop-panel" role="status" data-copy="waiting">正在加载…</p>
+    <div id="checkout" class="checkout-layout" hidden>
+      <section class="shop-panel cart-panel" aria-labelledby="cart-heading">
+        <h2 id="cart-heading" data-copy="cart">购物车</h2>
+        <ul id="order-items" class="checkout-items"></ul>
+      </section>
+      <form id="order-form" class="shop-panel shop-form">
+        <label><span data-copy="country">配送国家</span><select name="country" required></select></label>
+        <label><span data-copy="recipient">收件人</span><input name="contactName" autocomplete="shipping name" maxlength="100" required></label>
+        <label><span data-copy="email">联系邮箱</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label><span data-copy="address">完整收货地址</span><textarea name="address" autocomplete="shipping street-address" maxlength="500" rows="4" required></textarea></label>
+        <p class="checkout-total"><span data-copy="subtotal">商品金额</span><output id="subtotal"></output></p>
+        <p class="shop-muted" data-copy="orderNote">提交后由商家确认运费、交付与收款方式。</p>
+        <button class="shop-button shop-primary" type="submit" data-copy="submitOrder" disabled>提交订单</button>
+        <p id="order-status" class="shop-status" role="status"></p>
+      </form>
+    </div>
+    <section id="receipt" class="shop-panel shop-receipt" tabindex="-1" hidden>
+      <h2 data-copy="orderSent">订单已提交，等待商家确认。</h2>
+      <p id="receipt-number"></p>
+      <a class="shop-button shop-secondary" href="/shop/" data-copy="back">继续逛商城</a>
+    </section>
+  </main>
+</body>
+</html>
